@@ -1,0 +1,31 @@
+# Environments
+venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project Specific Folders (Large Files & Models)
+stubs/
+models/*.pt
+input_videos/
+output_videos/
+tactical_db/
+football-players-detection-1/
+
+# Generated Data / Temporary AI Context
+match_tracking_data.json
+ai_context.jpg
+retrieved_tactical_frame.jpg
+
+# Old Code
+old_code/
+
+# IDE / OS Files
+.vscode/
+.idea/
+.DS_Store
