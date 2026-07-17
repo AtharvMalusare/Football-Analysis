@@ -1,7 +1,6 @@
 # ⚽ Tactical AI: Multimodal Computer Vision Pipeline for Real-Time Soccer Analysis
 
-> **Author:** Atharv Malusare, Shreyash Nadgouda, Eshan Pandhare| Indiana University Bloomington
-
+> **Author:** Atharv Malusare
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python)](https://python.org)
 [![YOLO](https://img.shields.io/badge/YOLO-v11-orange)](https://ultralytics.com)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green?logo=opencv)](https://opencv.org)
@@ -40,6 +39,8 @@ The pipeline also integrates a **Multimodal Retrieval-Augmented Generation (RAG)
 - **Data Chunking** — Tracking data is exported to JSON, converting spatial coordinates into semantic movement summaries for rolling 5-second windows.
 - **Vector Database** — Stores textual tactical summaries in **ChromaDB**.
 - **Visual-Language Inference** — Queries retrieve the most relevant tactical window, extract the specific annotated video frame, and pass both the pre-calculated movement data and the image to **LLaVA (via Ollama)** for deep tactical Q&A.
+
+<img width="856" height="972" alt="image" src="https://github.com/user-attachments/assets/9fc592ec-1230-4ccf-b341-3154c2529497" />
 
 ---
 
